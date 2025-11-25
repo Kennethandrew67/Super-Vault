@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.shape.SVGPath?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+
+            prefWidth="800" prefHeight="600"
+            style="-fx-background-color: linear-gradient(to bottom right, #667eea 0%, #764ba2 100%);">
+
+    <!-- Center Container -->
+    <center>
+        <StackPane>
+            <VBox alignment="CENTER" spacing="35" maxWidth="450" maxHeight="550" style="
+                    -fx-padding: 50 40;
+                    -fx-background-radius: 20;
+                    -fx-background-color: rgba(255, 255, 255, 0.95);
+                    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 25, 0, 0, 8);
+                ">
+
+                <!-- Logo/Icon Section -->
+                <VBox alignment="CENTER" spacing="10">
+                    <StackPane style="
+                            -fx-background-color: linear-gradient(to bottom right, #667eea, #764ba2);
+                            -fx-background-radius: 50;
+                            -fx-pref-width: 80;
+                            -fx-pref-height: 80;
+                        ">
+                        <SVGPath content="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm0 10.99h7c-.53 4.12-3.28 7.79-7 8.94V12H5V6.3l7-3.11v8.8z" 
+                                 fill="white" scaleX="2.5" scaleY="2.5"/>
+                    </StackPane>
+                    
+                    <Label text="Super Vault" style="
+                            -fx-font-size: 36px;
+                            -fx-font-weight: bold;
+                            -fx-text-fill: #2d3748;
+                        " />
+                    
+                    <Label text="Secure Password Manager" style="
+                            -fx-font-size: 14px;
+                            -fx-text-fill: #718096;
+                        " />
+                </VBox>
+
+                <!-- Input Section -->
+                <VBox spacing="12" alignment="CENTER">
+                    <Label text="Master Password" style="
+                            -fx-font-size: 14px;
+                            -fx-font-weight: 600;
+                            -fx-text-fill: #4a5568;
+                            -fx-alignment: center-left;
+                        " />
+                    
+                    <PasswordField fx:id="passwordField" promptText="Enter your master password" style="
+                            -fx-pref-width: 350;
+                            -fx-font-size: 15px;
+                            -fx-background-radius: 12;
+                            -fx-padding: 14 16;
+                            -fx-background-color: #f7fafc;
+                            -fx-border-color: #e2e8f0;
+                            -fx-border-radius: 12;
+                            -fx-border-width: 2;
+                        "/>
+                </VBox>
+
+                <!-- Button Section -->
+                <VBox spacing="15" alignment="CENTER">
+                    <Button text="Unlock Vault" fx:id="submitButton" defaultButton="true" style="
+                            -fx-background-color: linear-gradient(to right, #667eea, #764ba2);
+                            -fx-text-fill: white;
+                            -fx-font-size: 16px;
+                            -fx-font-weight: bold;
+                            -fx-background-radius: 12;
+                            -fx-padding: 14 0;
+                            -fx-pref-width: 350;
+                            -fx-cursor: hand;
+                        ">
+                        <effect>
+                            <javafx.scene.effect.DropShadow color="rgba(102, 126, 234, 0.4)" radius="10" offsetY="4"/>
+                        </effect>
+                    </Button>
+
+                </VBox>
+
+                <!-- Security Notice -->
+                <HBox spacing="8" alignment="CENTER" style="-fx-padding: 10 0 0 0;">
+                    <SVGPath content="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z" 
+                             fill="#48bb78" scaleX="0.8" scaleY="0.8"/>
+                    <Label text="Your data is encrypted and secure" style="
+                            -fx-font-size: 12px;
+                            -fx-text-fill: #48bb78;
+                            -fx-font-weight: 600;
+                        " />
+                </HBox>
+
+            </VBox>
+        </StackPane>
+    </center>
+
+</BorderPane>
